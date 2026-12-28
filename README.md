@@ -1,4 +1,4 @@
-::: {align="center"}
+
 🤖 AI Test Case Generator
 Generate structured software test cases from natural-language requirements using a locally running LLM.
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -147,44 +147,8 @@ login functionality
 📄 Sample Generated Output
 The following is based on the application's observed terminal output for
 the sample login requirement.
-TC001 --- Login with valid credentials
----
-Field                               Generated value
----
-Priority                            High
-Steps                               Open login page → Enter username →
-Enter valid password → Click login
-Expected result                     User successfully logs in
-TC002 --- Login with invalid username
----
-Field                               Generated value
----
-Priority                            High
-Steps                               Open login page → Enter invalid
-username → Enter valid password →
-Click login
-Expected result                     Error message is displayed for
-invalid username
-TC003 --- Login with invalid password
----
-Field                               Generated value
----
-Priority                            High
-Steps                               Open login page → Enter valid
-username → Enter invalid password →
-Click login
-Expected result                     Error message is displayed for
-invalid password
-TC004 --- Login with blank username
----
-Field                               Generated value
----
-Priority                            Medium
-Steps                               Open login page → Enter blank
-username → Enter valid password →
-Click login
-Expected result                     Error message is displayed for
-blank username
+<img width="1381" height="782" alt="image" src="https://github.com/user-attachments/assets/f9197edd-f1f9-4d15-ada5-cde213eab3e5" />
+
 🎯 What This Project Demonstrates
 Building a basic LLM-powered Python application.
 Connecting LangChain to a locally hosted model through Ollama.
