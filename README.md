@@ -169,7 +169,6 @@ This project is part of my hands-on learning journey in Generative AI
 and AI Engineering, building on my experience in software testing and
 automation.
 ---
-::: {align="center"}
 ⭐ If you find this project useful, consider giving the repository a
 star!
-:::
+
